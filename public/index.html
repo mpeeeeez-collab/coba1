@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Media Link Tool</title>
+    <meta name="description" content="Tool sederhana untuk membaca embed resmi dari Facebook, Instagram, dan TikTok." />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <h1>Social Media Link Tool</h1>
+        <p class="muted">
+          Tempel link Facebook, Instagram, atau TikTok untuk mengambil preview dan embed resmi.
+        </p>
+
+        <form id="form">
+          <input id="url" type="url" placeholder="Tempel link di sini..." required />
+          <button type="submit">Proses</button>
+        </form>
+
+        <div id="status" class="status"></div>
+        <div id="result" class="result"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
